@@ -1,0 +1,3 @@
+U2|Elshan veliyev|avde@.el|123|USER
+U1|EL|el@el.el|123|ADMIN
+U3|Admin User|admin@r.az|adminpass|ADMIN
